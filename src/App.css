@@ -1,38 +1,212 @@
-.App {
+.container {
   text-align: center;
+  margin-top: 50px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.input-section {
+  margin-bottom: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+input {
+  padding: 10px;
+  width: 200px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+button {
+  padding: 10px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 10px;
+}
+
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.input-section input {
+  padding: 10px;
+  width: 250px;
+}
+
+.input-section button {
+  padding: 10px;
+  margin-left: 10px;
+}
+
+.filters {
+  margin: 20px;
+}
+
+.filters button {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.todo-item {
+  background: #f5f5f5;
+  margin: 10px auto;
+  padding: 10px;
+  width: 300px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+body {
+  background: linear-gradient(to right, #667eea, #764ba2);
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 500px;
+  margin: 80px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+input {
+  padding: 10px;
+  width: 70%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #667eea;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5a67d8;
+}
+
+.filters {
+  margin-top: 15px;
+}
+
+.filters button {
+  margin: 5px;
+  background: #ddd;
+  color: black;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #f3f3f3;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Dark Mode */
+.dark {
+  background: #1e1e2f;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.dark .todo-item {
+  background: #2c2c3c;
 }
 
-@keyframes App-logo-spin {
+.dark input {
+  background: #333;
+  color: white;
+  border: none;
+}
+
+/* Hover Effects */
+button {
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Active Filter */
+.filters button {
+  opacity: 0.6;
+}
+
+.filters button:hover {
+  opacity: 1;
+}
+
+.filters button:focus {
+  background: #667eea;
+  color: white;
+}
+
+.container {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
   from {
-    transform: rotate(0deg);
+    opacity: 0;
+    transform: translateY(20px);
   }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: translateY(0);
   }
+}
+
+.todo-item {
+  transition: all 0.3s ease;
+}
+
+.todo-item:hover {
+  transform: scale(1.02);
+}
+
+.filters button {
+  opacity: 0.6;
+}
+
+.filters button.active {
+  background: #667eea;
+  color: white;
+  opacity: 1;
 }
