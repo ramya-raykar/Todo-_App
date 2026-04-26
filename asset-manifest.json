@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/todo-app/static/css/main.1985ff5b.css",
+    "main.js": "/todo-app/static/js/main.b6885391.js",
+    "static/js/453.a75d08ec.chunk.js": "/todo-app/static/js/453.a75d08ec.chunk.js",
+    "index.html": "/todo-app/index.html",
+    "main.1985ff5b.css.map": "/todo-app/static/css/main.1985ff5b.css.map",
+    "main.b6885391.js.map": "/todo-app/static/js/main.b6885391.js.map",
+    "453.a75d08ec.chunk.js.map": "/todo-app/static/js/453.a75d08ec.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1985ff5b.css",
+    "static/js/main.b6885391.js"
+  ]
+}
